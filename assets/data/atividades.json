@@ -1,15 +1,1 @@
-[
- {
-  "id": "stela-infra",
-  "pasta": "stela-infra/",
-  "titulo": "Stela Infra: plantão da infraestrutura",
-  "descricao": "Avaliação gamificada: num painel de infraestrutura simulado, resolva 4 chamados sorteados (rede, DHCP, DNS, contas, permissões, e-mail, LDAP, monitoramento) em 50 minutos, sem derrubar o cliente. Individual, em sala, com o login da faculdade e o código da sala.",
-  "link": "",
-  "bimestre": "2º",
-  "valor": "6,0 pontos",
-  "arquivo": "",
-  "arquivo_nome": "",
-  "imagem": false,
-  "alt": ""
- }
-]
+[]
